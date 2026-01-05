@@ -1,0 +1,284 @@
+/* Bonus Styling (Can be ignored, won't cause much logic issue) */
+html, body {
+    margin: 0;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img {
+    border: 2px solid black;
+}
+hr {
+    border: 0px;
+}
+hr.main {
+    height: 3px;
+    background-color: black;
+}
+hr.sub {
+    height: 2px;
+    background-color: black;
+    width: 80%;
+}
+h1 {
+    text-align: center;
+}
+
+.BasicInformation, 
+.ProfilePicture, 
+.project,
+.school, 
+.work, 
+.Extra {
+    background-color: #dddddd;
+}
+/* Navigation Bar Basic Styling --------------------------------------- */
+.NavigationBar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: #000000;
+    z-index: 10000;
+}
+/* NavigationBar Link Basic Styling --------- */
+.NavigationBar a {
+    color: #eeeeee;
+    font-size: 20px;
+    padding: 10px;
+    text-decoration: none;
+}
+/* Dark Theme Button */
+#DarkTheme {
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+/* NavigationBar Link (Hovering) ----------- */
+.NavigationBar a:hover {
+    text-decoration: underline;
+}
+
+/* Introduction Section --------------------------------------------- */
+
+/* Introduction Basic Styling -------------- */
+#Introduction {
+    position: fixed;
+    min-height: 100vh;
+    padding: 10px;
+    max-width: 90%;
+    margin: auto 5%;
+    left: 0;
+    right: 0;
+    top: 10px;
+    z-index: 0;
+}
+.IntroductionSpacing {
+    height: 100vh;   
+    pointer-events: none;
+}
+
+/* Text Styling For All Heading ------------- */
+h1 {
+    font-size: 50px;
+}
+h2 {
+    font-size: 40px;
+}
+h3 {
+    font-size: 30px;
+    text-align: center;
+
+}
+/* Profile Basic Styling -------------------- */
+.Profile {
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    margin-left: 5%;
+    justify-content: space-evenly;
+}
+/* Profile Picture Basic Styling ------------ */
+.ProfilePicture label {
+    padding: 10px;
+}
+.ProfilePicture img {
+    max-width: 15vw;
+    max-height: auto;
+    border-radius: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    object-fit: cover;
+}
+.ProfilePicture h3 {
+    margin-top: 0;
+}
+.ProfilePicture {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0px 8px 8px;
+    border: solid black 2px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* BasicInformation Basic Styling -------------*/
+.BasicInformation h2 {
+    text-align: center;
+}
+.BasicInformation {
+    padding: 10px;
+    border: solid black 2px;
+    border-radius: 10px;
+    box-shadow: 0 8px 8px;
+    width: 30%;
+    text-align: center;
+}
+.BasicInformation p {
+    font-size: 20px;
+}
+.BasicInformation a:hover {
+    color: red;
+}
+
+/* First Content : My Project ------------------------------------- */
+
+/* Project Basic Styling and Sizing */
+#Project {
+    position: relative;
+    z-index: 2;
+    background-color: #eeeeee;
+    max-width: 100%;
+    min-height: 100vh;
+    padding: 0 5% 20px;
+}
+
+/* Project Content Basic Styling and Sizing */
+.ProjectContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+/* Three small project basic styling and sizing */
+.project {
+    width: 25%;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 8px 8px;
+}
+.project p {
+    font-size: 18px;
+}
+.project img {
+    width: 80%;
+    margin-left: 10%; margin-right: 10%;
+    box-shadow: 0 8px 8px;
+}
+
+/* Second Content : My Education ------------------------------------ */
+
+/* Education Basic Styling and Sizing */
+#Education {
+    position: relative;
+    z-index: 2;
+    background-color: lightcyan;
+    min-height: 100vh;
+    max-width: 100%;
+    padding: 0 5% 20px;
+}
+.EducationContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.school {
+    width: 20%;
+    border: solid black 2px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    box-shadow: 0 8px 8px;
+}
+.school p {
+    padding: 20px;
+}
+.school h4 {
+    text-align: center;
+}
+.school img {
+    margin: auto 10%;
+    width: 80%;
+    height: auto;
+    box-shadow: 0 8px 8px;
+}
+
+/* Third content : Working Experience ------------------------------ */
+
+/* Working Simple Styling and Sizing */
+#Working {
+    position: relative;
+    z-index: 2;
+    background-color: #eeeeee;
+    min-height: 100vh;
+    max-width: 100%;
+    padding: 0 5% 20px;
+}
+.WorkingContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.work {
+    width: 25%;
+    border: solid black 2px;
+    padding: 10px;
+    font-size: large;
+    border-radius: 10px;
+    box-shadow: 0 8px 8px;
+}
+
+/* Bonus Info : Hobbies -------------------------------------------- */
+
+#Hobbies {
+    position: relative;
+    z-index: 2;
+    background-color: lightcyan;
+    max-width: 100%;
+    padding: 0 5% 20px;
+    min-height: 100vh;
+}
+
+.HobbiesContent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.Extra {
+    width: 25%;
+    border: solid 2px black;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 8px 8px;
+}
+.Extra a, .BasicInformation a {
+    color: black;
+    text-decoration: none;
+}
+.Extra a:hover, .Extra a:focus {
+    color: red;
+}
+

@@ -1,0 +1,51 @@
+body.dark {
+    background-color: rgb(31, 31, 31);
+    color: white;
+}
+
+body.dark #DarkTheme {
+    color: black;
+    background-color: white;
+}
+body.dark #DarkTheme:focus {
+    background-color: lightgray;
+}
+
+body.dark .NavigationBar {
+    background-color: white;
+}
+
+body.dark .NavigationBar a {
+    color: black;
+}
+body.dark hr {
+    border: none;
+    background-color: white;
+}
+
+body.dark .ProfilePicture,
+body.dark .BasicInformation, 
+body.dark .project, 
+body.dark .school, 
+body.dark .work, 
+body.dark .Extra  {
+    background-color: black;
+    border: solid white 2px;
+}
+
+body.dark #Education, 
+body.dark #Project, 
+body.dark #Working, 
+body.dark #Hobbies {
+    background-color: black;
+}
+
+body.dark .Extra a, 
+body.dark .BasicInformation a {
+    color: white;
+}
+
+body.dark .Extra a:Hover, 
+body.dark .Extra a:focus {
+    color: red;
+}
